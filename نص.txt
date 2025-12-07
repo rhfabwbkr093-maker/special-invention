@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Behind Café Menu</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #ffffff;
+            color: #000000;
+            margin: 0;
+            padding: 0;
+        }
+        header {
+            background-color: #FF7F50; /* برتقالي */
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+        h2 {
+            color: #FF7F50;
+            border-bottom: 2px solid #FF7F50;
+            padding-bottom: 5px;
+        }
+        .menu-section {
+            margin: 20px;
+        }
+        .menu-item {
+            display: flex;
+            justify-content: space-between;
+            padding: 8px 0;
+            border-bottom: 1px solid #ddd;
+        }
+        .menu-item:last-child {
+            border-bottom: none;
+        }
+        .price {
+            font-weight: bold;
+        }
+        .language-toggle {
+            text-align: center;
+            margin: 10px;
+        }
+        .toggle-button {
+            padding: 8px 16px;
+            margin: 5px;
+            border: none;
+            cursor: pointer;
+            background-color: #FF7F50;
+            color: white;
+            font-weight: bold;
+            border-radius: 5px;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Behind Café – المنيو</h1>
+    </header>
+
+    <div class="language-toggle">
+        <button class="toggle-button" onclick="showArabic()">العربي</button>
+        <button class="toggle-button" onclick="showEnglish()">English</button>
+    </div>
+
+    <div id="menu-ar">
+        <div class="menu-section">
+            <h2>المشروبات الباردة</h2>
+            <div class="menu-item"><span>قهوة اليوم حجم كبير</span><span class="price">19</span></div>
+            <div class="menu-item"><span>قهوة اليوم حجم عادي</span><span class="price">16</span></div>
+            <div class="menu-item"><span>اسبريسو الفريدو</span><span class="price">22</span></div>
+            <div class="menu-item"><span>ايس امريكانو</span><span class="price">20</span></div>
+            <div class="menu-item"><span>ايس كركديه</span><span class="price">29</span></div>
+            <div class="menu-item"><span>ايس ماتشا</span><span class="price">27</span></div>
+            <div class="menu-item"><span>ايس V60 إثيوبي</span><span class="price">27</span></div>
+            <div class="menu-item"><span>ايس V60 كولومبي</span><span class="price">29</span></div>
+            <div class="menu-item"><span>ايس لاتيه</span><span class="price">23</span></div>
+            <div class="menu-item"><span>ايس سبانش لاتيه</span><span class="price">25</span></div>
+            <div class="menu-item"><span>ماء</span><span class="price">3</span></div>
+        </div>
+
+        <div class="menu-section">
+            <h2>المشروبات الساخنة</h2>
+            <div class="menu-item"><span>فلات وايت</span><span class="price">21</span></div>
+            <div class="menu-item"><span>كورتادو</span><span class="price">19</span></div>
+            <div class="menu-item"><span>سبانش لاتيه</span><span class="price">23</span></div>
+            <div class="menu-item"><span>لاتيه</span><span class="price">21</span></div>
+            <div class="menu-item"><span>كابتشينو</span><span class="price">21</span></div>
+            <div class="menu-item"><span>امريكانو</span><span class="price">19</span></div>
+            <div class="menu-item"><span>اسبريسو</span><span class="price">17</span></div>
+            <div class="menu-item"><span>هوت تشوكلت</span><span class="price">29</span></div>
+            <div class="menu-item"><span>قهوة اليوم</span><span class="price">14</span></div>
+            <div class="menu-item"><span>V60 إثيوبي</span><span class="price">25</span></div>
+            <div class="menu-item"><span>V60 كولومبي</span><span class="price">26</span></div>
+        </div>
+
+        <div class="menu-section">
+            <h2>الحلويات</h2>
+            <div class="menu-item"><span>سقنتشر تراميسو</span><span class="price">39</span></div>
+            <div class="menu-item"><span>كلاسيك بودينغ</span><span class="price">46</span></div>
+            <div class="menu-item"><span>كرانشي بودينغ</span><span class="price">43</span></div>
+            <div class="menu-item"><span>كرانشي بيكان</span><span class="price">39</span></div>
+            <div class="menu-item"><span>بيهايند تشوكلت</span><span class="price">42</span></div>
+            <div class="menu-item"><span>تشيز كيك مدريد</span><span class="price">39</span></div>
+        </div>
+    </div>
+
+    <div id="menu-en" style="display:none;">
+        <div class="menu-section">
+            <h2>Cold Drinks</h2>
+            <div class="menu-item"><span>Coffee of the Day – Large</span><span class="price">19</span></div>
+            <div class="menu-item"><span>Coffee of the Day – Regular</span><span class="price">16</span></div>
+            <div class="menu-item"><span>Iced Espresso Freddo</span><span class="price">22</span></div>
+            <div class="menu-item"><span>Iced Americano</span><span class="price">20</span></div>
+            <div class="menu-item"><span>Iced Hibiscus</span><span class="price">29</span></div>
+            <div class="menu-item"><span>Iced Matcha</span><span class="price">27</span></div>
+            <div class="menu-item"><span>Iced V60 Ethiopian</span><span class="price">27</span></div>
+            <div class="menu-item"><span>Iced V60 Colombian</span><span class="price">29</span></div>
+            <div class="menu-item"><span>Iced Latte</span><span class="price">23</span></div>
+            <div class="menu-item"><span>Iced Spanish Latte</span><span class="price">25</span></div>
+            <div class="menu-item"><span>Water</span><span class="price">3</span></div>
+        </div>
+
+        <div class="menu-section">
+            <h2>Hot Drinks</h2>
+            <div class="menu-item"><span>Flat White</span><span class="price">21</span></div>
+            <div class="menu-item"><span>Cortado</span><span class="price">19</span></div>
+            <div class="menu-item"><span>Spanish Latte</span><span class="price">23</span></div>
+            <div class="menu-item"><span>Latte</span><span class="price">21</span></div>
+            <div class="menu-item"><span>Cappuccino</span><span class="price">21</span></div>
+            <div class="menu-item"><span>Americano</span><span class="price">19</span></div>
+            <div class="menu-item"><span>Espresso</span><span class="price">17</span></div>
+            <div class="menu-item"><span>Hot Chocolate</span><span class="price">29</span></div>
+            <div class="menu-item"><span>Coffee of the Day</span><span class="price">14</span></div>
+            <div class="menu-item"><span>V60 Ethiopian</span><span class="price">25</span></div>
+            <div class="menu-item"><span>V60 Colombian</span><span class="price">26</span></div>
+        </div>
+
+        <div class="menu-section">
+            <h2>Desserts</h2>
+            <div class="menu-item"><span>Signature Tiramisu</span><span class="price">39</span></div>
+            <div class="menu-item"><span>Classic Pudding</span><span class="price">46</span></div>
+            <div class="menu-item"><span>Crunchy Pudding</span><span class="price">43</span></div>
+            <div class="menu-item"><span>Crunchy Pecan</span><span class="price">39</span></div>
+            <div class="menu-item"><span>Behind Chocolate</span><span class="price">42</span></div>
+            <div class="menu-item"><span>Madrid Cheesecake</span><span class="price">39</span></div>
+        </div>
+    </div>
+
+    <script>
+        function showArabic() {
+            document.getElementById('menu-ar').style.display = 'block';
+            document.getElementById('menu-en').style.display = 'none';
+        }
+        function showEnglish() {
+            document.getElementById('menu-ar').style.display = 'none';
+            document.getElementById('menu-en').style.display = 'block';
+        }
+    </script>
+</body>
+</html>
